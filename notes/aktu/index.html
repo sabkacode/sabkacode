@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="google-site-verification" content="UpCtnERv_OdHBR4c5vAHfn8VcnpYshlSEutWzbxSKwY" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <title>AKTU - Notes</title>
+        <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "otqed8ed9r");
+</script>
+        <style>
+            .pp{
+                color:blue;
+            }
+            .pp:hover{
+                text-decoration:underline;
+            }
+        </style>
+    </head>
+    <script language="JavaScript" type="text/javascript">
+        //Message to display whenever right click on website
+        var message = "Sorry, Right Click have been disabled."; 
+        function click(e) {
+            if (document.all) {
+                if (event.button == 2 || event.button == 3) {
+                    alert(message);
+                    return false;
+                }
+            }
+            else{
+                if (e.button == 2 || e.button == 3) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    alert(message);
+                    return false;
+                }
+            }
+        }
+
+        if (document.all) {
+            document.onmousedown = click;
+        }
+        else {
+            document.onclick = click;
+        }
+        document.oncontextmenu = function () {
+            return false;
+        };
+    </script>
+    <body>
+        <div id="nav"></div>
+        <main>
+            <!-- Card grid for different sections -->
+			<h1>AKTU MCA & MBA Notes – Complete Study Material</h1>
+
+<p>
+Welcome to the AKTU Notes section. This page provides structured academic study material 
+for students of Dr. A. P. J. Abdul Kalam Technical University (AKTU).
+Here you can access semester-wise notes, syllabus details, previous year question papers,
+important questions, practical files, and recommended books for MCA and MBA courses.
+</p>
+
+<p>
+All content is prepared according to AKTU examination pattern and syllabus guidelines
+to help students perform better in university semester examinations.
+</p>
+
+<h2>Available Courses Under AKTU</h2>
+
+<p>
+Select your course below to access detailed notes and subject-wise academic resources.
+Each section contains structured study material to support your semester preparation.
+</p>
+            <h2>Select Course</h2><br>
+            <div class="card-container">
+                <div class="card" onclick="window.location.href='https://sabkacode.vercel.app/notes/aktu/mca'">
+                    <h3>MCA</h3>
+                    <p>Master of Computer Application</p>
+		</div><!--
+                <div class="card" onclick="window.location.href='https://sabkacode.vercel.app/notes/aktu/int/mca'">
+                    <h3>MCA (Int.)</h3>
+ 	            <p>Master of Computer Application <center>(Integrated)</center></p>
+                </div>-->
+                <div class="card" onclick="window.location.href='https://sabkacode.vercel.app/notes/aktu/mba'">
+                    <h3>MBA</h3>
+                    <p>Master of Business Administration</p>
+		</div><!--
+                <div class="card" onclick="window.location.href='https://sabkacode.vercel.app/notes/aktu/int/mba'">
+                    <h3>MBA (Int.)</h3>
+                    <p>Master of Business Administration <center>(Integrated)</center></p>
+                </div>-->
+            </div>
+			<hr>
+
+<h2>Why Choose These AKTU Notes?</h2>
+
+<ul>
+<li>Semester-wise structured study material</li>
+<li>Exam-oriented important questions</li>
+<li>Previous year university question papers</li>
+<li>Concept explanation in simple language</li>
+<li>Updated syllabus coverage</li>
+</ul>
+
+<h3>For MCA Students</h3>
+
+<p>
+The MCA section includes programming subjects, data structures, operating systems,
+database management systems, computer networks, artificial intelligence,
+software engineering, and advanced computing subjects.
+These notes help in both theoretical and practical exam preparation.
+</p>
+
+<h3>For MBA Students</h3>
+
+<p>
+The MBA section includes management principles, organizational behavior,
+financial management, marketing management, human resource management,
+business communication, operations research, and strategic management topics.
+Structured notes help students prepare for university semester exams efficiently.
+</p>
+
+<p>
+This platform is regularly updated with new academic resources to ensure
+students get accurate and exam-relevant study material for AKTU.
+</p>
+        </main><br><br><br><br><br><br><br><br><br><br>
+    </body>
+   </html>
+
+<!-- NAV INCLUDE SCRIPT -->
+<script>
+fetch("../../../../nav.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("nav").innerHTML = data;
+  })
+  .catch(error => console.error("Nav load error:", error));
+</script>
